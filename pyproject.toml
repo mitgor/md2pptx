@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2pptx"
+version = "0.1.0"
+description = "Convert Markdown with Mermaid diagrams to PowerPoint presentations"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "mitgor" },
+]
+keywords = ["markdown", "powerpoint", "pptx", "mermaid", "diagrams", "slides", "presentation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
+dependencies = [
+    "python-pptx>=0.6.21",
+    "click>=8.0",
+]
+
+[project.scripts]
+md2pptx = "md2pptx.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/mitgor/md2pptx"
+Repository = "https://github.com/mitgor/md2pptx"
+Issues = "https://github.com/mitgor/md2pptx/issues"
